@@ -49,7 +49,8 @@
     }
 
     var cats = d.categories || [];
-    var grille = el('div', 'grid');
+    zone.appendChild(el('p', 'meta', "Les articles sont classés par catégorie. Chaque bloc donne le nombre d'articles et les deux plus récents."));
+    var grille = el('div', 'vgrid');
     cats.forEach(function (c) {
       var liste = tous.filter(function (a) { return (a.categories || []).indexOf(c) >= 0; });
       if (!liste.length) return;
