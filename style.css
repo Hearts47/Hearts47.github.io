@@ -70,3 +70,4 @@ figure.mcd figcaption{font-size:.85rem;margin-top:.4rem;opacity:.85}
 .vitem{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:.7rem 1rem}.vitem>a{font-weight:600;overflow-wrap:anywhere}.vitem .meta{color:var(--mu)}
 .vcat{display:flex;flex-direction:column}.vcat .thb{margin-top:auto;width:100%;border-radius:10px;white-space:normal;text-align:center;padding:.5rem .8rem}
 .vgrid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));margin:.6rem 0 1rem}
+.vcat .thb{display:flex;justify-content:center;align-items:center;text-align:center}
