@@ -1,6 +1,212 @@
 {
  "theme": "Assistants de code et fiabilité du code généré",
- "mis_a_jour": null,
- "sources": {},
- "articles": []
+ "categories": [
+  "Assistants de code",
+  "Génération de code et vibe coding",
+  "Fiabilité et qualité du code",
+  "Développeurs et métier"
+ ],
+ "mis_a_jour": "2026-12-27",
+ "sources": {
+  "Le Monde Informatique : Données et IA": {
+   "ok": true,
+   "lus": 50
+  },
+  "Le Monde Informatique : Applications et développement": {
+   "ok": true,
+   "lus": 15
+  },
+  "The GitHub Blog (en anglais)": {
+   "ok": true,
+   "lus": 10
+  },
+  "Simon Willison's Weblog (en anglais)": {
+   "ok": true,
+   "lus": 30
+  }
+ },
+ "articles": [
+  {
+   "titre": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-27",
+   "lien": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-25",
+   "lien": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
+   "source": "Le Monde Informatique : Applications et développement",
+   "date": "2026-12-24",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Quoting Boris Cherny",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-23",
+   "lien": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-22",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
+   "categories": [
+    "Développeurs et métier"
+   ]
+  },
+  {
+   "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-21",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
+   "categories": [
+    "Génération de code et vibe coding"
+   ]
+  },
+  {
+   "titre": "These are the Copilot skills GitHub employees use every day",
+   "source": "The GitHub Blog (en anglais)",
+   "date": "2026-12-21",
+   "lien": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-21",
+   "lien": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "categories": [
+    "Développeurs et métier"
+   ]
+  },
+  {
+   "titre": "Fetching and streaming user-provided URLs with safehttpx",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-21",
+   "lien": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-19",
+   "lien": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Quoting Maciej Cegłowski",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-19",
+   "lien": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-18",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+   "categories": [
+    "Développeurs et métier"
+   ]
+  },
+  {
+   "titre": "Quoting Hang Xu",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-18",
+   "lien": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "llm-openai-via-codex 0.1a1",
+   "source": "Simon Willison's Weblog (en anglais)",
+   "date": "2026-12-18",
+   "lien": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
+   "categories": [
+    "Génération de code et vibe coding",
+    "Développeurs et métier"
+   ]
+  },
+  {
+   "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
+   "categories": [
+    "Développeurs et métier"
+   ]
+  },
+  {
+   "titre": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "source": "The GitHub Blog (en anglais)",
+   "date": "2026-12-17",
+   "lien": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "categories": [
+    "Assistants de code",
+    "Fiabilité et qualité du code"
+   ]
+  },
+  {
+   "titre": "How to use evals to make GitHub Copilot more effective",
+   "source": "The GitHub Blog (en anglais)",
+   "date": "2026-12-16",
+   "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "source": "The GitHub Blog (en anglais)",
+   "date": "2026-12-15",
+   "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "categories": [
+    "Assistants de code"
+   ]
+  }
+ ]
 }
