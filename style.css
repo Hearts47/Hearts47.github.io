@@ -48,3 +48,10 @@ footer{border-top:1px solid var(--ln);color:var(--mu);padding:1.2rem 0;font-size
 [data-theme=dark] .thb .sun{transform:rotate(-90deg)}[data-theme=light] .thb .moon{transform:rotate(90deg)}
 body,.card,.tile,.top,.stats div,.tw,th,td,.hero,.tag,nav a{transition:background-color .35s,color .35s,border-color .35s}
 .tw th{min-width:150px}
+details.gal{border:1px solid var(--ln);border-radius:14px;background:var(--card);margin:.8rem 0;padding:.2rem 1rem}
+details.gal summary{cursor:pointer;padding:.8rem 0;font-weight:600}
+details.gal summary span{margin-left:.5rem;font-size:.85em;opacity:.7;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.8rem;margin:.8rem 0 1.2rem}
+.grid figure{margin:0}
+.grid img{width:100%;height:auto;border-radius:10px;border:1px solid var(--ln);display:block}
+.grid figcaption{font-size:.82rem;margin-top:.3rem;opacity:.85}
