@@ -1,0 +1,229 @@
+{
+ "max_articles": 150,
+ "themes": {
+  "cyber": {
+   "titre": "Sécurité des applications web",
+   "exiger": [],
+   "categories": [
+    {
+     "nom": "Injections SQL",
+     "filtre": true,
+     "mots_cles": [
+      "injection",
+      "sql",
+      "sqli"
+     ]
+    },
+    {
+     "nom": "XSS et CSRF",
+     "filtre": true,
+     "mots_cles": [
+      "xss",
+      "cross-site",
+      "csrf",
+      "script intersite"
+     ]
+    },
+    {
+     "nom": "Authentification et sessions",
+     "filtre": true,
+     "mots_cles": [
+      "authentification",
+      "session",
+      "oauth",
+      "jeton",
+      "token",
+      "sso",
+      "cookie",
+      "passkey"
+     ]
+    },
+    {
+     "nom": "PHP, WordPress et CMS",
+     "filtre": true,
+     "mots_cles": [
+      "php",
+      "wordpress",
+      "plugin",
+      "joomla",
+      "drupal",
+      "laravel",
+      "symfony",
+      "cms"
+     ]
+    },
+    {
+     "nom": "Applications web et API",
+     "filtre": true,
+     "mots_cles": [
+      "application web",
+      "applications web",
+      "site web",
+      "sites web",
+      "web",
+      "api",
+      "owasp",
+      "navigateur",
+      "javascript",
+      "framework"
+     ]
+    },
+    {
+     "nom": "Failles et correctifs",
+     "filtre": false,
+     "mots_cles": [
+      "faille",
+      "vulnerabilit",
+      "correctif",
+      "patch",
+      "cve",
+      "exploit",
+      "zero-day",
+      "zero day",
+      "0-day"
+     ]
+    }
+   ],
+   "flux": [
+    {
+     "nom": "Le Monde Informatique : Cybersécurité",
+     "url": "https://www.lemondeinformatique.fr/flux/cybersecurite-conformite.xml",
+     "site": "https://www.lemondeinformatique.fr"
+    },
+    {
+     "nom": "Le Monde Informatique : Applications et développement",
+     "url": "https://www.lemondeinformatique.fr/flux/applications-developpement.xml",
+     "site": "https://www.lemondeinformatique.fr"
+    },
+    {
+     "nom": "CERT-FR",
+     "url": "https://cert.cyber.gouv.fr/feed/",
+     "site": "https://cert.cyber.gouv.fr"
+    },
+    {
+     "nom": "IT-Connect : actualités sécurité",
+     "url": "https://www.it-connect.fr/actualites/actu-securite/feed/",
+     "site": "https://www.it-connect.fr"
+    },
+    {
+     "nom": "Developpez.com : sécurité",
+     "url": "https://securite.developpez.com/index/rss",
+     "site": "https://securite.developpez.com"
+    }
+   ]
+  },
+  "ia": {
+   "titre": "Assistants de code et fiabilité du code généré",
+   "exiger": [
+    "ia",
+    "intelligence artificielle",
+    "ai",
+    "llm",
+    "copilot",
+    "gpt",
+    "claude",
+    "gemini",
+    "generative",
+    "agent",
+    "agents",
+    "cursor",
+    "codex",
+    "mistral",
+    "modele",
+    "modeles"
+   ],
+   "categories": [
+    {
+     "nom": "Assistants de code",
+     "filtre": true,
+     "mots_cles": [
+      "copilot",
+      "assistant de code",
+      "assistants de code",
+      "assistant de codage",
+      "assistants de codage",
+      "cursor",
+      "codex",
+      "claude code",
+      "windsurf",
+      "agent de codage",
+      "agents de codage",
+      "coding agent",
+      "coding assistant",
+      "code assistant"
+     ]
+    },
+    {
+     "nom": "Génération de code et vibe coding",
+     "filtre": true,
+     "mots_cles": [
+      "vibe coding",
+      "generation de code",
+      "generer du code",
+      "code genere",
+      "codage",
+      "coder avec",
+      "programmation assistee",
+      "ai-generated code",
+      "generated code"
+     ]
+    },
+    {
+     "nom": "Fiabilité et qualité du code",
+     "filtre": true,
+     "mots_cles": [
+      "fiabilite",
+      "qualite du code",
+      "hallucination",
+      "revue de code",
+      "code review",
+      "dette technique",
+      "bugs",
+      "code vulnerable",
+      "code fiable",
+      "securite du code",
+      "failles dans le code"
+     ]
+    },
+    {
+     "nom": "Développeurs et métier",
+     "filtre": true,
+     "mots_cles": [
+      "developpeur",
+      "developpeurs",
+      "programmeur",
+      "programmeurs",
+      "ingenieur logiciel",
+      "software engineer",
+      "developer",
+      "developers",
+      "genie logiciel",
+      "developpement logiciel"
+     ]
+    }
+   ],
+   "flux": [
+    {
+     "nom": "Le Monde Informatique : Données et IA",
+     "url": "https://www.lemondeinformatique.fr/flux/donnees-ia.xml",
+     "site": "https://www.lemondeinformatique.fr"
+    },
+    {
+     "nom": "Le Monde Informatique : Applications et développement",
+     "url": "https://www.lemondeinformatique.fr/flux/applications-developpement.xml",
+     "site": "https://www.lemondeinformatique.fr"
+    },
+    {
+     "nom": "The GitHub Blog (en anglais)",
+     "url": "https://github.blog/feed/",
+     "site": "https://github.blog"
+    },
+    {
+     "nom": "Simon Willison's Weblog (en anglais)",
+     "url": "https://simonwillison.net/atom/everything/",
+     "site": "https://simonwillison.net"
+    }
+   ]
+  }
+ }
+}

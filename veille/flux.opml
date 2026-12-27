@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>Veille de Duncan Andriola</title></head><body>
+<outline text="Sécurité des applications web" title="Sécurité des applications web">
+  <outline type="rss" text="Le Monde Informatique : Cybersécurité" title="Le Monde Informatique : Cybersécurité" xmlUrl="https://www.lemondeinformatique.fr/flux/cybersecurite-conformite.xml" htmlUrl="https://www.lemondeinformatique.fr"/>
+  <outline type="rss" text="Le Monde Informatique : Applications et développement" title="Le Monde Informatique : Applications et développement" xmlUrl="https://www.lemondeinformatique.fr/flux/applications-developpement.xml" htmlUrl="https://www.lemondeinformatique.fr"/>
+  <outline type="rss" text="CERT-FR" title="CERT-FR" xmlUrl="https://cert.cyber.gouv.fr/feed/" htmlUrl="https://cert.cyber.gouv.fr"/>
+  <outline type="rss" text="IT-Connect : actualités sécurité" title="IT-Connect : actualités sécurité" xmlUrl="https://www.it-connect.fr/actualites/actu-securite/feed/" htmlUrl="https://www.it-connect.fr"/>
+  <outline type="rss" text="Developpez.com : sécurité" title="Developpez.com : sécurité" xmlUrl="https://securite.developpez.com/index/rss" htmlUrl="https://securite.developpez.com"/>
+</outline>
+<outline text="Assistants de code et fiabilité du code généré" title="Assistants de code et fiabilité du code généré">
+  <outline type="rss" text="Le Monde Informatique : Données et IA" title="Le Monde Informatique : Données et IA" xmlUrl="https://www.lemondeinformatique.fr/flux/donnees-ia.xml" htmlUrl="https://www.lemondeinformatique.fr"/>
+  <outline type="rss" text="Le Monde Informatique : Applications et développement" title="Le Monde Informatique : Applications et développement" xmlUrl="https://www.lemondeinformatique.fr/flux/applications-developpement.xml" htmlUrl="https://www.lemondeinformatique.fr"/>
+  <outline type="rss" text="The GitHub Blog (en anglais)" title="The GitHub Blog (en anglais)" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog"/>
+  <outline type="rss" text="Simon Willison's Weblog (en anglais)" title="Simon Willison's Weblog (en anglais)" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net"/>
+</outline>
+</body></opml>
