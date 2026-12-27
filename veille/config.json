@@ -33,7 +33,6 @@
       "oauth",
       "jeton",
       "token",
-      "sso",
       "cookie",
       "passkey"
      ]
@@ -60,12 +59,10 @@
       "applications web",
       "site web",
       "sites web",
-      "web",
       "api",
       "owasp",
       "navigateur",
-      "javascript",
-      "framework"
+      "javascript"
      ]
     },
     {
@@ -225,5 +222,6 @@
     }
    ]
   }
- }
+ },
+ "portee": "titre"
 }

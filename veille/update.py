@@ -131,7 +131,7 @@ def main():
                 print(f"[{cle}] flux en erreur : {flux['nom']} ({erreur})", file=sys.stderr)
                 continue
             for a in articles:
-                texte = normaliser(a["titre"] + " " + a["resume"])
+                texte = normaliser(a["titre"] if config.get("portee") == "titre" else a["titre"] + " " + a["resume"])
                 if a["lien"] in connus:
                     continue
                 cats = classer(texte, theme)
