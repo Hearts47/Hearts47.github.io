@@ -8,7 +8,69 @@
   "Applications web et API",
   "Failles et correctifs"
  ],
- "mis_a_jour": null,
- "sources": {},
- "articles": []
+ "mis_a_jour": "2026-12-27",
+ "sources": {
+  "Le Monde Informatique : Cybersécurité": {
+   "ok": true,
+   "lus": 50
+  },
+  "Le Monde Informatique : Applications et développement": {
+   "ok": true,
+   "lus": 15
+  },
+  "CERT-FR": {
+   "ok": true,
+   "lus": 40
+  },
+  "IT-Connect : actualités sécurité": {
+   "ok": true,
+   "lus": 15
+  },
+  "Developpez.com : sécurité": {
+   "ok": true,
+   "lus": 20
+  }
+ },
+ "articles": [
+  {
+   "titre": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+   "source": "Le Monde Informatique : Cybersécurité",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+   "categories": [
+    "PHP, WordPress et CMS",
+    "Failles et correctifs"
+   ]
+  },
+  {
+   "titre": "PHP prépare de nouveaux correctifs pour des failles critiques",
+   "source": "Le Monde Informatique : Cybersécurité",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+   "categories": [
+    "PHP, WordPress et CMS",
+    "Failles et correctifs"
+   ]
+  },
+  {
+   "titre": "Vulnérabilité dans Drupal (17 décembre 2026)",
+   "source": "CERT-FR",
+   "date": "2026-12-17",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+   "categories": [
+    "PHP, WordPress et CMS",
+    "Failles et correctifs"
+   ]
+  },
+  {
+   "titre": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+   "source": "CERT-FR",
+   "date": "2026-12-17",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   "categories": [
+    "PHP, WordPress et CMS",
+    "Failles et correctifs"
+   ]
+  }
+ ]
 }
