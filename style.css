@@ -47,3 +47,4 @@ footer{border-top:1px solid var(--ln);color:var(--mu);padding:1.2rem 0;font-size
 [data-theme=dark] .thb .moon{fill:var(--on)}[data-theme=light] .thb .sun{stroke:var(--on)}
 [data-theme=dark] .thb .sun{transform:rotate(-90deg)}[data-theme=light] .thb .moon{transform:rotate(90deg)}
 body,.card,.tile,.top,.stats div,.tw,th,td,.hero,.tag,nav a{transition:background-color .35s,color .35s,border-color .35s}
+.tw th{min-width:150px}
