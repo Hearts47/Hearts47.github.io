@@ -55,3 +55,6 @@ details.gal summary span{margin-left:.5rem;font-size:.85em;opacity:.7;font-weigh
 .grid figure{margin:0}
 .grid img{width:100%;height:auto;border-radius:10px;border:1px solid var(--ln);display:block}
 .grid figcaption{font-size:.82rem;margin-top:.3rem;opacity:.85}
+figure.mcd{margin:1.2rem 0;max-width:900px}
+figure.mcd img{width:100%;height:auto;border-radius:10px;border:1px solid var(--ln);display:block}
+figure.mcd figcaption{font-size:.85rem;margin-top:.4rem;opacity:.85}
