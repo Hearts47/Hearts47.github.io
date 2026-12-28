@@ -127,15 +127,17 @@
      "nom": "Fuites et piratages de sites",
      "filtre": true,
      "mots_cles": [
+      "fuite",
+      "fuites",
       "fuite de donnees",
-      "fuite de donnees",
-      "piratage",
-      "pirate",
       "defacement",
       "ddos",
-      "site pirate",
       "donnees volees",
-      "donnees derobees"
+      "donnees derobees",
+      "site pirate",
+      "sites pirates",
+      "piratage de site",
+      "piratage de sites"
      ]
     },
     {
