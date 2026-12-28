@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Collecte des flux de la veille (lancée chaque jour par GitHub Actions).
 """Collecte les articles des flux RSS/Atom listés dans config.json.
 
 Pour chaque thème : on lit les flux, on garde les articles dont le titre ou le
