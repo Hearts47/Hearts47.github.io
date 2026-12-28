@@ -6,7 +6,7 @@
   "Fiabilité et qualité du code",
   "Développeurs et métier"
  ],
- "mis_a_jour": "2026-12-27",
+ "mis_a_jour": "2026-12-28",
  "derniere_verif": "2026-12-28",
  "sources": {
   "Le Monde Informatique : Données et IA": {
@@ -37,6 +37,34 @@
    ]
   },
   {
+   "titre": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-23",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-22",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-22",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
+   "categories": [
+    "Assistants de code",
+    "Génération de code et vibe coding"
+   ]
+  },
+  {
    "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
    "source": "Le Monde Informatique : Données et IA",
    "date": "2026-12-21",
@@ -55,10 +83,28 @@
    ]
   },
   {
+   "titre": "Quand les agents IA d'OpenAI commencent à faire société",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-21",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
    "titre": "llm-openai-via-codex 0.1a1",
    "source": "Simon Willison's Weblog (en anglais)",
    "date": "2026-12-18",
    "lien": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-18",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
    "categories": [
     "Assistants de code"
    ]
@@ -91,6 +137,42 @@
    ]
   },
   {
+   "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
+   "categories": [
+    "Génération de code et vibe coding"
+   ]
+  },
+  {
+   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Google Cloud balise le passage en production des agents IA multimodaux",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Les géants de l'IA se disputent le contrôle agentique du PC",
+   "source": "Le Monde Informatique : Applications et développement",
+   "date": "2026-12-17",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/les-geants-de-l-ia-se-disputent-le-controle-agentique-du-pc",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
    "titre": "How to use evals to make GitHub Copilot more effective",
    "source": "The GitHub Blog (en anglais)",
    "date": "2026-12-16",
@@ -100,10 +182,65 @@
    ]
   },
   {
+   "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-16",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-16",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
+   "categories": [
+    "Génération de code et vibe coding"
+   ]
+  },
+  {
    "titre": "How GitHub Copilot Fusion can save energy on coding agent tasks",
    "source": "The GitHub Blog (en anglais)",
    "date": "2026-12-15",
    "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-15",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "DeepSeek V4.1 Flash progresse dans la programmation et l'IA agentique",
+   "source": "Le Monde Informatique : Données et IA",
+   "date": "2026-12-15",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
+   "categories": [
+    "Assistants de code",
+    "Génération de code et vibe coding"
+   ]
+  },
+  {
+   "titre": "Meta lance Muse en France et accélère dans l’IA agentique",
+   "source": "Le Monde Informatique : Applications et développement",
+   "date": "2026-12-08",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/meta-lance-muse-en-france-et-accelere-dans-l-ia-agentique",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
+  {
+   "titre": "Apple réfléchit à un App Store pour les agents IA afin de préserver son modèle économique",
+   "source": "Le Monde Informatique : Applications et développement",
+   "date": "2026-12-08",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/apple-reflechit-a-un-app-store-pour-les-agents-ia-afin-de-preserver-son-modele-economique",
    "categories": [
     "Assistants de code"
    ]
