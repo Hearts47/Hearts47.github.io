@@ -38,7 +38,7 @@
     var stats = el('div', 'vstats');
     var n30 = tous.filter(function (a) { return jours(a.date) <= 30; }).length;
     var n7 = tous.filter(function (a) { return jours(a.date) <= 7; }).length;
-    [[tous.length, 'articles suivis'], [n7, 'cette semaine'], [n30, 'ces 30 derniers jours'], [d.mis_a_jour ? dateFr(d.mis_a_jour) : '-', 'dernière mise à jour']].forEach(function (x) {
+    [[tous.length, 'articles suivis'], [n7, 'cette semaine'], [n30, 'ces 30 derniers jours'], [d.mis_a_jour ? dateFr(d.mis_a_jour) : '-', 'dernier ajout'], [d.derniere_verif ? dateFr(d.derniere_verif) : '-', 'dernière vérification des flux']].forEach(function (x) {
       var b = el('div'); b.appendChild(el('strong', null, String(x[0]))); b.appendChild(el('span', null, x[1])); stats.appendChild(b);
     });
     zone.appendChild(stats);

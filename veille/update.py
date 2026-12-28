@@ -142,7 +142,7 @@ def main():
                 connus[a["lien"]] = {"titre": a["titre"], "source": flux["nom"], "date": date, "lien": a["lien"], "categories": cats}
                 nouveaux += 1
         liste = sorted(connus.values(), key=lambda a: a["date"], reverse=True)[:maximum]
-        resultat = {"theme": theme["titre"], "categories": [c["nom"] for c in theme["categories"]], "mis_a_jour": ancien.get("mis_a_jour"), "sources": sources, "articles": liste}
+        resultat = {"theme": theme["titre"], "categories": [c["nom"] for c in theme["categories"]], "mis_a_jour": ancien.get("mis_a_jour"), "derniere_verif": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "sources": sources, "articles": liste}
         if nouveaux or ancien.get("sources") != sources or not chemin.exists():
             resultat["mis_a_jour"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         chemin.write_text(json.dumps(resultat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
