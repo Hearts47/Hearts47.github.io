@@ -9,8 +9,8 @@
   "Fuites et piratages de sites",
   "Failles et correctifs"
  ],
- "mis_a_jour": "2026-12-28",
- "derniere_verif": "2026-12-28",
+ "mis_a_jour": "2026-12-29",
+ "derniere_verif": "2026-12-29",
  "sources": {
   "Le Monde Informatique : Cybersécurité": {
    "ok": true,
@@ -18,7 +18,7 @@
   },
   "Le Monde Informatique : Applications et développement": {
    "ok": true,
-   "lus": 15
+   "lus": 16
   },
   "CERT-FR": {
    "ok": true,
@@ -42,6 +42,15 @@
    "categories": [
     "Authentification et sessions",
     "Failles et correctifs"
+   ]
+  },
+  {
+   "titre": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+   "source": "IT-Connect : actualités sécurité",
+   "date": "2026-12-28",
+   "lien": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+   "categories": [
+    "Applications web et API"
    ]
   },
   {
