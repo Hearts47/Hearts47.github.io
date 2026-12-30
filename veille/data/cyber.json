@@ -9,8 +9,8 @@
   "Fuites et piratages de sites",
   "Failles et correctifs"
  ],
- "mis_a_jour": "2026-12-29",
- "derniere_verif": "2026-12-29",
+ "mis_a_jour": "2026-12-30",
+ "derniere_verif": "2026-12-30",
  "sources": {
   "Le Monde Informatique : Cybersécurité": {
    "ok": true,
@@ -18,7 +18,7 @@
   },
   "Le Monde Informatique : Applications et développement": {
    "ok": true,
-   "lus": 16
+   "lus": 15
   },
   "CERT-FR": {
    "ok": true,
@@ -34,6 +34,34 @@
   }
  },
  "articles": [
+  {
+   "titre": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+   "source": "Le Monde Informatique : Cybersécurité",
+   "date": "2026-12-30",
+   "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+   "categories": [
+    "Applications web et API"
+   ]
+  },
+  {
+   "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+   "source": "IT-Connect : actualités sécurité",
+   "date": "2026-12-30",
+   "lien": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+   "categories": [
+    "Authentification et sessions"
+   ]
+  },
+  {
+   "titre": "Google affirme qu'un pirate a dérobé les modèles d'IA Gemini 4 Hydrogen et Carbon après s'être introduit dans un environnement de test cloud, en exploitant une faille liée aux identifiants d'un employé",
+   "source": "Developpez.com : sécurité",
+   "date": "2026-12-29",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390637/Google-affirme-qu-un-pirate-a-derobe-les-modeles-d-IA-Gemini-4-Hydrogen-et-Carbon-apres-s-etre-introduit-dans-un-environnement-de-test-cloud-en-exploitant-une-faille-liee-aux-identifiants-d-un-employe/",
+   "categories": [
+    "Authentification et sessions",
+    "Failles et correctifs"
+   ]
+  },
   {
    "titre": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
    "source": "IT-Connect : actualités sécurité",
