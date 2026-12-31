@@ -6,8 +6,8 @@
   "Fiabilité et qualité du code",
   "Développeurs et métier"
  ],
- "mis_a_jour": "2026-12-30",
- "derniere_verif": "2026-12-30",
+ "mis_a_jour": "2026-12-31",
+ "derniere_verif": "2026-12-31",
  "sources": {
   "Le Monde Informatique : Données et IA": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "Le Monde Informatique : Applications et développement": {
    "ok": true,
-   "lus": 15
+   "lus": 14
   },
   "The GitHub Blog (en anglais)": {
    "ok": true,
@@ -27,6 +27,15 @@
   }
  },
  "articles": [
+  {
+   "titre": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "source": "The GitHub Blog (en anglais)",
+   "date": "2026-12-30",
+   "lien": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "categories": [
+    "Assistants de code"
+   ]
+  },
   {
    "titre": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
    "source": "Le Monde Informatique : Applications et développement",
